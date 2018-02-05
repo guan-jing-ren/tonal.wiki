@@ -105,8 +105,20 @@ In-built functions
     - @
     - overloads
     - module
+        - identifiers
     - class
+        - args
+        - bases
+        - members
     - function
+        - captures
+        - args
+        - expressions
+        - returns
+        - yields
+    - scope
+    - visibility
+    - file line column
 - concept functions
     - ! && || ^^
 - list functions
