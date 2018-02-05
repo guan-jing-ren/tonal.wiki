@@ -15,6 +15,7 @@ Declarations
 - cast
 - label
 - (u16|u32)?R.\*?"().\*?"
+- //
 
 Flow control
 -
@@ -116,6 +117,7 @@ In-built functions
         - expressions
         - returns
         - yields
+    - template
     - scope
     - visibility
     - file line column
