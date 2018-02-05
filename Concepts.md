@@ -179,7 +179,7 @@ A function is literal when it is
   1. called with literal object arguments
   2. accesses only local objects, and
     2a. non-mutable global objects
-  3. only calls functions that meet critera 2 and 2a
+  3. only calls functions that meet criteria 2 and 2a
     3a. includes constructors
     3b. includes allocations
 
@@ -190,3 +190,4 @@ An object is literal when it is
 
 All literal objects are evaluated at compile time.
 Literal object evaluation occurs for objects supplied as concept arguments.
+Literal evaluation continues until all referenced entities no longer contains generated lists.
