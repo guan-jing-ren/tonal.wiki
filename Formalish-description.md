@@ -107,12 +107,12 @@ In-built functions
     - module
         - identifiers
     - class
-        - args
+        - params
         - bases
         - members
     - function
-        - captures
-        - args
+        - members
+        - params
         - expressions
         - returns
         - yields
