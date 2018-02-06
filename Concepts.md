@@ -52,7 +52,7 @@ program structure
   module // .decl for declaration, .desc for description
   concept // non-polymorphic by default
   class // non-reference by default
-  function // non-dispatching, non-resumable, pure by default
+  function // non-dispatching, non-resumable, non-throwing, pure by default
   scope
   expression
   symbol
