@@ -199,5 +199,5 @@ Capabilities
   - Copy-on-write concept policy
   - Object layout concept policy
   - Allocator concept policy
-  - Event concept policy
+  - Event concept policy (same as logging and condition handling? ie, using aspect oriented programming?)
   - Versioning policy
