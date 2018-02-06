@@ -191,3 +191,12 @@ An object is literal when it is
 All literal objects are evaluated at compile time.
 Literal object evaluation occurs for objects supplied as concept arguments.
 Literal evaluation continues until all referenced entities no longer contains generated lists.
+
+/////////////////////////////////////////////////////////////////////
+
+Capabilities
+  - Small-object-optimization concept policy
+  - Copy-on-write concept policy
+  - Object layout concept policy
+  - Allocator concept policy
+  - Event concept policy
