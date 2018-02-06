@@ -200,3 +200,4 @@ Capabilities
   - Object layout concept policy
   - Allocator concept policy
   - Event concept policy
+  - Versioning policy
