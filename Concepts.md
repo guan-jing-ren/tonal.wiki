@@ -194,10 +194,11 @@ Literal evaluation continues until all referenced entities no longer contains ge
 
 /////////////////////////////////////////////////////////////////////
 
-Capabilities
-  - Small-object-optimization concept policy
-  - Copy-on-write concept policy
-  - Object layout concept policy
-  - Allocator concept policy
-  - Event concept policy (same as logging and condition handling? ie, using aspect oriented programming?)
-  - Versioning policy
+Capabilities as zero-cost concepts or policies
+  - Small-object-optimization
+  - Copy-on-write
+  - Object layout
+  - Allocator
+  - Event (same as logging and condition handling? ie, using aspect oriented programming or compile-time hooks?)
+  - State transitions
+  - Versioning
