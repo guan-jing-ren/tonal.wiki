@@ -53,6 +53,11 @@ Special values
 - infinity
 - nan
 - epsilon
+- this
+- this_function
+- this_class
+- this_template
+- file line column paren byte_pos
 - main
 
 Atom types
@@ -120,7 +125,7 @@ In-built functions
     - template
     - scope
     - visibility
-    - file line column
+    - file line column paren byte_pos
 - concept functions
     - ! && || ^^
 - list functions
