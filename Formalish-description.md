@@ -57,7 +57,11 @@ Special values
 - this_function
 - this_class
 - this_template
-- file line column paren byte_pos
+- this_file
+- this_line
+- this_column 
+- this_paren
+- this_byte
 - main
 
 Atom types
